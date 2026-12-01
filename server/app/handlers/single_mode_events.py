@@ -117,6 +117,8 @@ _SCENARIO_STORY = {
     # UAF: the Director's tiers on URA's stories; Ryoka's (111) on her own.
     207108: 400000009, 207109: 400000010, 207110: 400000011, 207111: 400000012,
     207100: 400007100, 207101: 400007101, 207102: 400007102,
+    # Missed on global GrandMasters
+    205113: 400000009, 205114: 400000010, 205115: 400000011, 205116: 400000012
 }
 
 # play_timing per event -- the client plays it in this context. 1 = start-of-turn
